@@ -2,9 +2,9 @@
 
 **Software Engineer (Frontend & Full Stack)** working mainly with **React, TypeScript, and Next.js**.
 
-For the past 5+ years, I built and maintained a B2B SaaS platform with 10k+ active users. Most of my work has been on the frontend: design systems (30+ accessible components), virtualized lists for large datasets, state/cache management, and automated testing. On the backend side, I've contributed to REST APIs, C# (.NET Core) services, and SQL Server.
+I spend most of my time building web interfaces, design systems, and automated tests, and also working across REST APIs, C# (.NET Core), and SQL Server when needed.
 
-Lately I've been integrating LLM features (SSE streaming, structured JSON) and building personal experiments with RAG, Tool Calling, and MCP, alongside AI-assisted workflows using Claude Code and Cursor.
+Lately I've been digging into LLMs (SSE streaming, structured outputs, RAG, Tool Calling, and MCP) and using AI-assisted workflows with Claude Code and Cursor.
 
 ---
 
